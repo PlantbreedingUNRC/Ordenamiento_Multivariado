@@ -36,4 +36,4 @@ Este repositorio contiene los scripts desarrollados para el procesamiento de dat
 * **Título:** Desarrollo e implementación de protocolos para el análisis del rendimiento y calidad en redes de evaluación de cultivares de trigo.
 * **Capítulo Relacionado:** Capítulo 6: Modelación estadística y ordenamiento de cultivares según rendimiento y calidad.
 * **Grado:** Tesis para optar al título de Doctora en Ciencias Agropecuarias.
-* **Estado:** En preparación / Finalización de manuscrito (2026).
+* **Estado:** Tesis defendida y aprobada el 09 de diciembre del 2026.
